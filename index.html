@@ -65,7 +65,11 @@ html {
   scroll-behavior: smooth;
 }
     Body {
-        background-color: rgb(24, 24, 24);
+        background-image: url('assets/iPhoneWallpaper.png');
+        -webkit-background-size: cover;
+        -moz-background-size: cover;
+        -o-background-size: cover;
+        background-size: cover;
     }
 .container {
   gap: 1.25rem;
@@ -99,13 +103,25 @@ html {
   z-index: -1;
   filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
 }
+.webicon {
+margin: auto;
+display: block;
+}
     </style>
 </head>
 <body>
 <div class="glass">
+<picture>
+
+  <source srcset="assets/png/logolight.png" media="(prefers-color-scheme: light)"/>
+
+  <source srcset="assets/png/logodark.png"  media="(prefers-color-scheme: dark)"/>
+
+  <img src="assets/png/logodark.png" alt="Moonlanding Logo" width="120" height="120" class="webicon"/>
+</picture>
 <h1>Moon Landing: The Sequel</h1>
-<h5>"What do you mean the sequel? The moon landing was fake!"</h5>
-<h3>Sup. It seems you have stumbled across my glorious corner. Stay awhile, because its not like I'm gonna let you leave anyway. While you're here, you might as well play some games or something like that.</h3>
+<h3>"What do you mean the sequel? The moon landing was fake!"</h3>
+<h4>Sup. It seems you have stumbled across my glorious corner. Stay awhile, because its not like I'm gonna let you leave anyway. While you're here, you might as well play some games or something like that.</h4>
 <h4>You could also go outside and touch grass, but we all know doing that is for the weirdos.</h4>
 </div>
 <div class="container">
@@ -113,6 +129,14 @@ html {
 <br></br>
 <br></br>
 <div class="glass">
+<picture>
+
+  <source srcset="assets/png/infolight.png" media="(prefers-color-scheme: light)"/>
+
+  <source srcset="assets/png/infodark.png"  media="(prefers-color-scheme: dark)"/>
+
+  <img src="assets/png/infodark.png" alt="Info Logo" width="120" height="120" class="webicon"/>
+</picture>
 <h2>About Me</h2>
 <h3>Man, I'm surprised you didn't just scroll down to the games. Anyway, around these parts I go by the name Computer Guy. One of my favorite hobbies is messing with these funny little boxes called computers. (I know, who could've guessed.) Christ has truly given me a gift to be able to do this neat stuff, and I hope that you will come to know him as well.</h3>
 <h3>I make games, programs, and do just other dumb things with computers.</h3>
@@ -122,6 +146,14 @@ html {
 <br></br>
 <br></br>
 <div class="glass">
+<picture>
+
+  <source srcset="assets/png/jesuslight.png" media="(prefers-color-scheme: light)"/>
+
+  <source srcset="assets/png/jesusdark.png"  media="(prefers-color-scheme: dark)"/>
+
+  <img src="assets/png/jesusdark.png" alt="Faith Logo" width="120" height="120" class="webicon"/>
+</picture>
 <h2>My Faith</h2>
 <h3>I learned about Jesus when I was in ye old second grade. I can't really remember what happened too well, but I do know the important stuff. I felt called to start believing in God, and following him after I had heard a sermon in a Good News Club. After the sermon, I went up to one of the people standing there and asked if he would pray with me to accept Jesus as my savior. Ever since that moment, I haven't looked back.</h3>
 <h3>Jesus has helped me and worked throughout my life so much that I can't even count. I promise you he is more worth it than anyone can ever imagine. You don't have to be perfect, and that's the point. Jesus died for us so that we can go to heaven, dispite the fact we are all sinners. Please, I beg you to look into this further, I promise you won't regret it.</h3>
@@ -131,11 +163,27 @@ html {
 <br></br>
 <br></br>
 <div class="glass">
+<picture>
+
+  <source srcset="assets/png/gameslight.png" media="(prefers-color-scheme: light)"/>
+
+  <source srcset="assets/png/gamesdark.png"  media="(prefers-color-scheme: dark)"/>
+
+  <img src="assets/png/gamesdark.png" alt="Games Logo" width="120" height="120" class="webicon"/>
+</picture>
 <h2>Games</h2>
 <h3>Well I'm going to assume your impaitent and just scrolled down to the games. If you did read the about me, then I fully give you consent to find my address and deliver pizza or something to it. Go on. I'm waiting.</h3>
 <h3>Here, you'll find a collection of games made by yours truly, who is the best at programming ali-</h3>
 <br></br>
 <div class="glass">
+<picture>
+
+  <source srcset="assets/png/wslight.png" media="(prefers-color-scheme: light)"/>
+
+  <source srcset="assets/png/wsdark.png"  media="(prefers-color-scheme: dark)"/>
+
+  <img src="assets/png/wsdark.png" alt="Walking Simulator Logo" width="120" height="120" class="webicon"/>
+</picture>
 <h2>Walking Simulator</h2>
 <h3>Yeah... uh.... this is the best one I have.</h3>
 <h3>Besides that, Walking Simulator is a game where you play as a 3-year-old named Timmy. You embark on a wonderful, goofy, and slightly depressing journey to your local gas station.</h3>
@@ -147,6 +195,14 @@ html {
 </div>
 <br></br>
 <div class="glass">
+<picture>
+
+  <source srcset="assets/png/complight.png" media="(prefers-color-scheme: light)"/>
+
+  <source srcset="assets/png/compdark.png"  media="(prefers-color-scheme: dark)"/>
+
+  <img src="assets/png/compdark.png" alt="ComputerGuy Logo" width="120" height="120" class="webicon"/>
+</picture>
 <h2>Computer Guy</h2>
 <h3>This game is my dream game; a work in progress. *Internal Screaming*</h3>
 <h3>A 2D platformer about strategy, use your resources well to pass each level.</h3>
@@ -157,6 +213,14 @@ html {
 </div>
 <br></br>
 <div class="glass">
+<picture>
+
+  <source srcset="assets/png/guylight.png" media="(prefers-color-scheme: light)"/>
+
+  <source srcset="assets/png/guydark.png"  media="(prefers-color-scheme: dark)"/>
+
+  <img src="assets/png/guydark.png" alt="The Guy Logo" width="120" height="120" class="webicon"/>
+</picture>
 <h2>The Guy</h2>
 <h3>Aw man, this one is good too, right guys? *Crickets*</h3>
 <h3>A random guy breaks into your house and demands that he stay for a week. If you don't keep him happy, bad things will happen....</h3>
