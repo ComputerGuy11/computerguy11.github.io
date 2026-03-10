@@ -65,12 +65,25 @@ html {
   scroll-behavior: smooth;
 }
     Body {
-        background-image: url('assets/iPhoneWallpaper.png');
+  
+    background-image: url('assets/png/WallpaperMain-Dark.png');
+  background-repeat: no-repeat;
         -webkit-background-size: cover;
         -moz-background-size: cover;
         -o-background-size: cover;
         background-size: cover;
+        background-position: center;
     }
+@media (prefers-color-scheme: dark) {
+  Body {
+    background-image: url('assets/png/WallpaperMain-Dark.png');
+  }
+}
+@media (prefers-color-scheme: light) {
+  Body {
+    background-image: url('assets/png/WallpaperMain-Light.png');
+  }
+}
 .container {
   gap: 1.25rem;
   margin: auto;
