@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <head>
   <title>Moon Landing: The Sequel</title>
-<link rel="icon" href="assets/png/logodark.png" type="image/x-icon">
+  <base href="/" target="_blank">
+<link rel="icon" href="/assets/png/logodark.png" type="image/x-icon">
   <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
@@ -68,7 +69,7 @@ html {
 }
     Body {
   
-    background-image: url('assets/png/WallpaperMain-Dark.png');
+    background-image: url('/assets/png/WallpaperMain-Dark.png');
   background-repeat: no-repeat;
         -webkit-background-size: cover;
         -moz-background-size: cover;
@@ -78,12 +79,12 @@ html {
     }
 @media (prefers-color-scheme: dark) {
   Body {
-    background-image: url('assets/png/WallpaperMain-Dark.png');
+    background-image: url('/assets/png/WallpaperMain-Dark.png');
   }
 }
 @media (prefers-color-scheme: light) {
   Body {
-    background-image: url('assets/png/WallpaperMain-Light.png');
+    background-image: url('/assets/png/WallpaperMain-Light.png');
   }
 }
 .container {
@@ -94,13 +95,13 @@ html {
 }
 .glass {
   position: relative;
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 255);
   backdrop-filter: blur(2px) saturate(180%);
   border: 1px solid rgba(255, 255, 255, 0.8);
   border-radius: 2rem;
   padding: 30px;
   box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), 
-              inset 0 4px 20px rgba(255, 255, 255, 0.3);
+  inset 0 4px 20px rgba(255, 255, 255, 0.3);
 }
 .glass::after {
   content: '';
@@ -114,7 +115,7 @@ html {
   backdrop-filter: blur(1px);
   box-shadow: inset -10px -8px 0px -11px rgba(255, 255, 255, 1),
               inset 0px -9px 0px -8px rgba(255, 255, 255, 1);
-  opacity: 0.6;
+  opacity: 1;
   z-index: -1;
   filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
 }
@@ -180,6 +181,12 @@ html {
 margin: auto;
 display: block;
 }
+.webiconmaster {
+  margin: auto;
+  display: block;
+width: 12%;
+height: 12%;
+}
 @media (prefers-color-scheme: dark) {
   h1{
     color: white;
@@ -226,11 +233,11 @@ display: block;
 <div class="glass">
 <picture>
 
-  <source srcset="assets/png/logolight.png" media="(prefers-color-scheme: light)"/>
+  <source srcset="/assets/png/logolight.png" media="(prefers-color-scheme: light)"/>
 
-  <source srcset="assets/png/logodark.png"  media="(prefers-color-scheme: dark)"/>
+  <source srcset="/assets/png/logodark.png"  media="(prefers-color-scheme: dark)"/>
 
-  <img src="assets/png/logodark.png" alt="Moonlanding Logo" width="120" height="120" class="webicon"/>
+  <img src="/assets/png/logodark.png" alt="Moonlanding Logo" width="120" height="120" class="webiconmaster"/>
 </picture>
 <h1>Moon Landing: The Sequel</h1>
 <h3>"What do you mean the sequel? The moon landing was fake!"</h3>
@@ -244,11 +251,11 @@ display: block;
 <div class="glass">
 <picture>
 
-  <source srcset="assets/png/newslight.png" media="(prefers-color-scheme: light)"/>
+  <source srcset="/assets/png/newslight.png" media="(prefers-color-scheme: light)"/>
 
-  <source srcset="assets/png/newsdark.png"  media="(prefers-color-scheme: dark)"/>
+  <source srcset="/assets/png/newsdark.png"  media="(prefers-color-scheme: dark)"/>
 
-  <img src="assets/png/newsdark.png" alt="News Logo" width="120" height="120" class="webicon"/>
+  <img src="/assets/png/newsdark.png" alt="News Logo" width="120" height="120" class="webicon"/>
 </picture>
 <h2>News</h2>
 <h3>Your center for updates on the website.</h3>
@@ -302,9 +309,9 @@ display: block;
 </picture>
 <h2>Rotary</h2>
 <h3>The ultimate feature packed fake calling app. Uses real iOS calling UI for the most accurate fake calls. It even supports custom audio for the calls! I know, I'm such a great developer.</h3>
-<h3>It might also cause your phone's battery to combust when the app is launched, but that is a feature, not a bug.</h3>
-<h4>(Note: You might notice a spoofed download. This is the same app but with a different name designed to look more like a real call.)</h4>
-<br></br>
+<h3>It might also cause your phone's battery to combust when the app is launched, but that is a feature, not a bug. (jk)</h3>
+<h3>(Note: You might notice a spoofed download. This is the same app but with a different name designed to look more like a real call.)</h3>
+<a href="/rotary/index.html"><h6>More Info</h6></a>
 <a href="assets/downloads/compinstaller/index.html"><h6>Download IPA File</h6></a>
 <a href="assets/downloads/complegacyinstaller/index.html"><h6>Download Spoofed IPA File</h6></a>
 </div>
@@ -340,6 +347,7 @@ display: block;
 <h3>What other surprises await as you journey through the game? What, did you just expect me to tell you? You gotta play the game to find out, you lazy bum.</h3>
 <br></br>
 <h6>Play Online</h6>
+<h6>More Info</h6>
 <h6>Steam Page</h6>
 <h6>Itch.io Page</h6>
 </div>
