@@ -70,6 +70,7 @@
   font-variation-settings:
     "wdth" 100;
 }
+
 a {
   text-decoration: none;
 }
@@ -88,7 +89,7 @@ background-color:rgb(0, 5, 69);
 }
 @media (prefers-color-scheme: light) {
   Body {
-    background-color:rgb(0, 12, 176);
+    background-color:rgb(255, 255, 255);
   }
 }
 .container {
@@ -157,9 +158,9 @@ background-color:rgb(0, 5, 69);
 @media (prefers-color-scheme: light) {
 .glass {
   position: relative;
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(89, 89, 89, 0.15);
   backdrop-filter: blur(2px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(90, 90, 90, 0.8);
   border-radius: 2rem;
   padding: 30px;
   box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), 
@@ -217,13 +218,31 @@ height: 12%;
   border-radius: 32px;
   box-shadow: inset -10px -8px 0px -11px rgb(44, 44, 44),
 }
-
+.articleimgmaster {
+  margin: auto;
+  display: block;
+  width: 75%;
+  height: 75%;
+  border-radius: 32px;
+  box-shadow: inset -10px -8px 0px -11px rgb(44, 44, 44),
+}
+@media (prefers-color-scheme: light) {
+.webdivider{
+  border: 0;
+  border-top: 1px solid #000000;
+  margin: 2.5rem auto;
+  width: 100%;
+  max-width: 680px;
+}
+}
+@media (prefers-color-scheme: dark) {
 .webdivider{
   border: 0;
   border-top: 1px solid #e8e8ed;
   margin: 2.5rem auto;
   width: 100%;
   max-width: 680px;
+}
 }
 @media (prefers-color-scheme: dark) {
   h1{
@@ -244,8 +263,11 @@ height: 12%;
   h6{
     color: white;
   }
-  i{
-    color: white;
+  .show-only-light{
+    display: none !important;
+  }
+  .show-only-dark{
+    display: block !important;
   }
 }
 @media (prefers-color-scheme: light) {
@@ -267,7 +289,12 @@ height: 12%;
   h6{
     color: rgb(0, 0, 0);
   }
-  
+  .show-only-light{
+    display: block !important;
+  }
+  .show-only-dark{
+    display: none !important;
+  }
 }
 .webiconmaster {
   margin: auto;
@@ -282,11 +309,15 @@ height: 12%;
 <div class="glass">
 <h4>Written on 6/13/26</h4>
   <h1>Moon Landing: The Sequel is here!</h1>
-  <img src="/test.png" alt="News Logo" class="articleimg"/>
+  <img src="/assets/png/news/test.png" alt="News Logo" class="articleimgmaster"/>
 <h6>I even drew a picture for the occasion. You better like it. Or else.</h6>
 <hr class="webdivider">
-<h3>Well after several months of formatting, HTML coding and struggling with CSS, I have finally created my website! This website will host my future games, software, and biased opinions on tech that no one cares about! Here's one to start off: I like liquid glass. Trust me, I can already hear the angry and pained screams of litterally everyone else on earth.</h3>
-<img src="/test.png" alt="News Logo" class="articleimg"/>
+<h3>After several months of formatting, HTML coding and struggling with CSS, I have finally created my website! This website will host my future games, software, and biased opinions on tech that no one cares about! Here's one to start off: I like liquid glass. Trust me, I can already hear the angry and pained screams of litterally everyone else on earth.</h3>
+<h3 class="show-only-light">I also spent 4 hours working on dark and light themes of every icon on the site. Was it worth it? Depends on if you switch your browser's theme to dark mode. I know you're using the light theme.</h3>
+<h3 class="show-only-dark">I also spent 4 hours working on dark and light themes of every icon on the site. Was it worth it? I guess so, because apparently your browser is on dark mode. Respect.</h3>
+<img src="/assets/png/news/news-rocket-icon-theme-comparison.png" alt="News Logo" class="articleimg"/>
+<h6>A comparison of the Moon Landing Logo in light and dark mode.</h6>
+<hr class="webdivider">
 </div>
 </div>
 </div>
