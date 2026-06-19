@@ -26,7 +26,7 @@
   font-optical-sizing: auto;
   font-weight: 450;
   font-style: normal;
-  font-size: 40px;
+  font-size: 30px;
   font-variation-settings:
     "wdth" 100;
 }
@@ -36,7 +36,7 @@
   font-optical-sizing: auto;
   font-weight: 400;
   font-style: normal;
-  font-size: 18px;
+  font-size: 25px;
   font-variation-settings:
     "wdth" 100;
 }
@@ -51,7 +51,14 @@
     "wdth" 100;
 }
  h5 {
-  text-align: center;
+    text-align: right;
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 15px;
+  font-variation-settings:
+    "wdth" 100;
 }
  h6 {
     text-align: center;
@@ -62,6 +69,9 @@
   font-size: 20px;
   font-variation-settings:
     "wdth" 100;
+}
+a {
+  text-decoration: none;
 }
 html {
   font-size: 100%;
@@ -135,7 +145,8 @@ html {
 .glass::after {
   content: '';
   position: absolute;
-  top: 0;margin: center;
+  top: 0;
+  margin: center;
   left: 0;
   width: 100%;
   height: 100%;
@@ -181,18 +192,37 @@ html {
 margin: auto;
 display: block;
 }
+
 .newscontainer {
   gap: 1.25rem;
+  max-width: 39.5rem;
+  width: 70%;
+  max-height: 40rem;
+  height: 100%;
   margin: auto;
-  width: 265px;
-  height: 265px;
-  display: block;
+  display: inline-block;
+  box-sizing: border-box;
+  text-overflow: ellipsis;
 }
+
+.newsarticles{
+margin: auto;
+}
+
 .webiconmaster {
-  margin: auto;
-  display: block;
+margin: auto;
+display: block;
 width: 12%;
 height: 12%;
+}
+.articleimg {
+  position: relative;
+  margin: auto;
+  display: inline-block;
+  width: 100%;
+  height: 100%;
+  border-radius: 16px;
+  box-shadow: inset -10px -8px 0px -11px rgb(44, 44, 44),
 }
 @media (prefers-color-scheme: dark) {
   h1{
@@ -234,6 +264,12 @@ height: 12%;
     color: rgb(0, 0, 0);
   }
 }
+.webiconmaster {
+  margin: auto;
+  display: block;
+width: 12%;
+height: 12%;
+}
     </style>
 </head>
 <body>
@@ -244,58 +280,29 @@ height: 12%;
 
   <source srcset="/assets/png/newsdark.png"  media="(prefers-color-scheme: dark)"/>
 
-  <img src="/assets/png/newsdark.png" alt="News Logo" width="120" height="120" class="webicon"/>
+  <img src="/assets/png/newsdark.png" alt="News Logo" width="120" height="120" class="webiconmaster"/>
 </picture>
-<h1>Moon Landing: The Sequel</h1>
-<h3>"What do you mean the sequel? The moon landing was fake!"</h3>
-<h4>Sup. It seems you have stumbled across my glorious corner. Stay awhile, because its not like I'm gonna let you leave anyway. While you're here, you might as well play some games or something like that.</h4>
-<h4>You could also go outside and touch grass, but we all know doing that is for the weirdos.</h4>
+<h1>Moon Landing: The Sequel - News Articles</h1>
+<h2>The center for news, updates, or other garbage on the website.</h2>
+<h3>Wowzas! You can now see what updates I am making on the website, and my incredibly biased opinions on big tech!</h3>
 </div>
 <br></br>
 <br></br>
-<br></br>
-<div class="glass">
+
+<div class="newsarticles">
 <div class="newscontainer">
 <div class="glass">
-  <picture>
+    <h5>Written on 6/13/26</h5>
+  <img class="articleimg" src="/test.png" alt="News Logo"/>
 
-  <source srcset="/assets/png/newslight.png" media="(prefers-color-scheme: light)"/>
-
-  <source srcset="/assets/png/newsdark.png"  media="(prefers-color-scheme: dark)"/>
-
-  <img src="/assets/png/newsdark.png" alt="News Logo" width="120" height="120" class="webicon"/>
-</picture>
-<h3>Moon Landing: The Sequel</h3>
+  <div>
+<h2>My Website has launched!</h2>
+<h4>Finally after months of preparation, my website is here.</h4>
+</div>
   </div>
   </div>
 
-  <div class="newscontainer">
-<div class="glass">
-  <picture>
 
-  <source srcset="/assets/png/newslight.png" media="(prefers-color-scheme: light)"/>
-
-  <source srcset="/assets/png/newsdark.png"  media="(prefers-color-scheme: dark)"/>
-
-  <img src="/assets/png/newsdark.png" alt="News Logo" width="120" height="120" class="webicon"/>
-</picture>
-<h3>Moon Landing: The Sequel</h3>
-  </div>
-  </div>
-
-  <div class="newscontainer">
-<div class="glass">
-  <picture>
-
-  <source srcset="/assets/png/newslight.png" media="(prefers-color-scheme: light)"/>
-
-  <source srcset="/assets/png/newsdark.png"  media="(prefers-color-scheme: dark)"/>
-
-  <img src="/assets/png/newsdark.png" alt="News Logo" width="120" height="120" class="webicon"/>
-</picture>
-<h3>Moon Landing: The Sequel</h3>
-  </div>
-  </div>
-  </div>
+</div>
 </body>
 </html>
