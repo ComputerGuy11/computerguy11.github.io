@@ -3,300 +3,26 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Walking Simulator - Play Online</title>
-    <link rel="shortcut icon" href="/assets/png/wsdark.png">
+    <title>Unity Web Player | Walking Simulator Demo</title>
+    <link rel="shortcut icon" href="TemplateData/favicon.ico">
     <link rel="stylesheet" href="TemplateData/style.css">
-    <style>
-      * {
-  box-sizing: border-box;
-}
- h1 {
-  text-align: center;
-  font-family: "Roboto", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 600;
-  font-style: normal;
-  font-size: 45px;
-  font-variation-settings:
-    "wdth" 100;
-}
- h2 {
-    text-align: center;
-  font-family: "Roboto", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 450;
-  font-style: normal;
-  font-size: 40px;
-  font-variation-settings:
-    "wdth" 100;
-}
- h3 {
-    text-align: center;
-  font-family: "Roboto", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-  font-size: 18px;
-  font-variation-settings:
-    "wdth" 100;
-}
- h4 {
-    text-align: center;
-  font-family: "Roboto", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 400;
-  font-style: normal;
-  font-size: 20px;
-  font-variation-settings:
-    "wdth" 100;
-}
- h5 {
-  text-align: center;
-}
- h6 {
-    text-align: center;
-  font-family: "Roboto", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: 550;
-  font-style: bold;
-  font-size: 20px;
-  font-variation-settings:
-    "wdth" 100;
-}
-html {
-  font-size: 100%;
-  scroll-behavior: smooth;
-}
-    Body {
-  
-    background-image: url('/assets/png/WallpaperMain-Dark.png');
-  background-repeat: no-repeat;
-        -webkit-background-size: cover;
-        -moz-background-size: cover;
-        -o-background-size: cover;
-        background-size: cover;
-        background-position: center;
-    }
-@media (prefers-color-scheme: dark) {
-  Body {
-    background-image: url('/assets/png/WallpaperMain-Dark.png');
-  }
-}
-@media (prefers-color-scheme: light) {
-  Body {
-    background-image: url('/assets/png/WallpaperMain-Light.png');
-  }
-}
-.container {
-  gap: 1.25rem;
-  margin: auto;
-  max-width: 60rem;
-  width: 100%;
-}
-.glass {
-  position: relative;
-  background: rgba(255, 255, 255, 255);
-  backdrop-filter: blur(2px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  border-radius: 2rem;
-  padding: 70px;
-  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), 
-  inset 0 4px 20px rgba(255, 255, 255, 0.3);
-}
-.glass::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 2rem;
-  backdrop-filter: blur(1px);
-  box-shadow: inset -10px -8px 0px -11px rgba(255, 255, 255, 1),
-              inset 0px -9px 0px -8px rgba(255, 255, 255, 1);
-  opacity: 1;
-  z-index: -1;
-  filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
-}
-
-@media (prefers-color-scheme: dark)
-{
-  .glass {
-  position: relative;
-  background: rgba(10, 10, 10, 0.15);
-  backdrop-filter: blur(2px) saturate(180%);
-  border: 1px solid rgba(0, 0, 0, 0.8);
-  border-radius: 2rem;
-  padding: 70px;
-  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), 
-              inset 0 4px 20px rgba(255, 255, 255, 0.3);
-}
-.glass::after {
-  content: '';
-  position: absolute;
-  top: 0;margin: center;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 2rem;
-  backdrop-filter: blur(1px);
-  box-shadow: inset -10px -8px 0px -11px rgb(44, 44, 44),
-              inset 0px -9px 0px -8px rgb(36, 36, 36);
-  opacity: 0.6;
-  z-index: -1;
-  filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
-}
-}
-.unity-container{
-    margin: auto;
-  margin-top: auto;
-  margin-bottom: auto;
-}
-.container {
-  gap: 1.25rem;
-  margin: auto;
-  max-width: 69rem;
-  width: 100%;
-}
-@media (prefers-color-scheme: light) {
-.glass {
-  position: relative;
-  background: rgba(255, 255, 255, 0.15);
-  backdrop-filter: blur(2px) saturate(180%);
-  border: 1px solid rgba(255, 255, 255, 0.8);
-  border-radius: 2rem;
-  padding: 70px;
-  box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), 
-              inset 0 4px 20px rgba(255, 255, 255, 0.3);
-}
-.glass::after {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(255, 255, 255, 0.1);
-  border-radius: 2rem;
-  backdrop-filter: blur(1px);
-  box-shadow: inset -10px -8px 0px -11px rgba(255, 255, 255, 1),
-              inset 0px -9px 0px -8px rgba(255, 255, 255, 1);
-  opacity: 0.6;
-  z-index: -1;
-  filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
-}
-}
-.webicon {
-margin: auto;
-display: block;
-}
-.webiconmaster {
-  margin: auto;
-  display: block;
-width: 12%;
-height: 12%;
-}
-@media (prefers-color-scheme: dark) {
-  h1{
-    color: white;
-  }
-  h2{
-    color: white;
-  }
-  h3{
-    color: white;
-  }
-  h4{
-    color: white;
-  }
-  h5{
-    color: white;
-  }
-  h6{
-    color: white;
-  }
-}
-@media (prefers-color-scheme: light) {
-  h1{
-    color: rgb(0, 0, 0);
-  }
-  h2{
-    color: rgb(0, 0, 0);
-  }
-  h3{
-    color: rgb(0, 0, 0);
-  }
-  h4{
-    color: rgb(0, 0, 0);
-  }
-  h5{
-    color: rgb(0, 0, 0);
-  }
-  h6{
-    color: rgb(0, 0, 0);
-  }
-}
-a {
-  text-decoration: none;
-}
-    </style>
   </head>
   <body>
-
-<div class="glass">
-<picture>
-
-  <source srcset="/assets/png/wslight.png" media="(prefers-color-scheme: light)"/>
-
-  <source srcset="/assets/png/wsdark.png"  media="(prefers-color-scheme: dark)"/>
-
-  <img src="/assets/png/wsdark.png" alt="Walking Simulator Logo" width="120" height="120" class="webiconmaster"/>
-</picture>
-<h1>Walking Simulator Demo</h1>
-<h3>The (Second) Stupidest Game on Earth</h3>
-<h4>Play the Game Online, or look at the Steam page. (You have no other options.)</h4>
-<h4>Try avoiding cars to get to your local gas station with the demo of Walking Simulator.</h4>
-</div>
-<br></br>
-<div class="container">
-<div class="glass">
-      <canvas id="unity-canvas" width=960 height=540 tabindex="-1"></canvas>
+    <div id="unity-container" class="unity-desktop">
+      <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
       <div id="unity-loading-bar">
+        <div id="unity-logo"></div>
         <div id="unity-progress-bar-empty">
           <div id="unity-progress-bar-full"></div>
         </div>
       </div>
       <div id="unity-warning"> </div>
       <div id="unity-footer">
+        <div id="unity-logo-title-footer"></div>
         <div id="unity-fullscreen-button"></div>
+        <div id="unity-build-title">Walking Simulator Demo</div>
       </div>
     </div>
-      </div>
-      <br></br>
-      <div class="container">
-<div class="glass">
-<picture>
-
-  <source srcset="/assets/png/infolight.png" media="(prefers-color-scheme: light)"/>
-
-  <source srcset="/assets/png/infodark.png"  media="(prefers-color-scheme: dark)"/>
-
-  <img src="/assets/png/infodark.png" alt="Info Logo" width="120" height="120" class="webicon"/>
-</picture>
-<h2>Get the Full Game</h2>
-<a target="_self" href="assets/downloads/rotary/Rotary-LATEST.ipa"><h6>Steam Page</h6></a>
-<a target="_self" href="assets/downloads/rotary/RotarySpoofed-LATEST.ipa"><h6>Itch.Io Page</h6></a>
-</div>
-</div>
-<br></br>
-<div class="container">
-<div class="glass">
-<a target="_self" href="/index.html"><h2>Back to Home</h2></a>
-  </div>
-</div>
-  </body>
     <script>
       var canvas = document.querySelector("#unity-canvas");
 
@@ -326,16 +52,16 @@ a {
       }
 
       var buildUrl = "Build";
-      var loaderUrl = buildUrl + "/WalkingSimulatorWeb.loader.js";
+      var loaderUrl = buildUrl + "/walkingsim.loader.js";
       var config = {
         arguments: [],
-        dataUrl: buildUrl + "/WalkingSimulatorWeb.data.gz",
-        frameworkUrl: buildUrl + "/WalkingSimulatorWeb.framework.js.gz",
-        codeUrl: buildUrl + "/WalkingSimulatorWeb.wasm.gz",
+        dataUrl: buildUrl + "/walkingsim.data.gz",
+        frameworkUrl: buildUrl + "/walkingsim.framework.js.gz",
+        codeUrl: buildUrl + "/walkingsim.wasm.gz",
         streamingAssetsUrl: "StreamingAssets",
-        companyName: "Goofy Goober Games",
-        productName: "Walking Simulator",
-        productVersion: "0.99",
+        companyName: "Computer Guy",
+        productName: "Walking Simulator Demo",
+        productVersion: "1.0",
         showBanner: unityShowBanner,
         // errorHandler: function(err, url, line) {
         //    alert("error " + err + " occurred at line " + line);
@@ -378,11 +104,11 @@ a {
 
       } else {
         // Desktop style: Render the game canvas in a window that can be maximized to fullscreen:
-        canvas.style.width = "960x";
-        canvas.style.height = "540px";
+        canvas.style.width = "960px";
+        canvas.style.height = "600px";
       }
 
-      canvas.style.background = "url('" + buildUrl + "/WalkingSimulatorWeb.jpg') center / cover";
+      canvas.style.background = "url('" + buildUrl + "/walkingsim.jpg') center / cover";
       document.querySelector("#unity-loading-bar").style.display = "block";
 
       var script = document.createElement("script");
