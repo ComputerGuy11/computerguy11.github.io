@@ -3,13 +3,30 @@
   <head>
     <meta charset="utf-8">
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
-    <title>Unity Web Player | Walking Simulator Demo</title>
-    <link rel="shortcut icon" href="TemplateData/favicon.ico">
+    <title>Walking Simulator - Play Online</title>
+    <link rel="shortcut icon" href="/assets/png/wsdark.png">
     <link rel="stylesheet" href="TemplateData/style.css">
   </head>
   <body>
-    <div id="unity-container" class="unity-desktop">
-      <canvas id="unity-canvas" width=960 height=600 tabindex="-1"></canvas>
+
+<div class="glass">
+<picture>
+
+  <source srcset="/assets/png/wslight.png" media="(prefers-color-scheme: light)"/>
+
+  <source srcset="/assets/png/wsdark.png"  media="(prefers-color-scheme: dark)"/>
+
+  <img src="/assets/png/wsdark.png" alt="Walking Simulator Logo" width="120" height="120" class="webiconmaster"/>
+</picture>
+<h1>Walking Simulator Demo</h1>
+<h3>The (Second) Stupidest Game on Earth</h3>
+<h4>Play the Game Online, or look at the Steam page. (You have no other options.)</h4>
+<h4>Try avoiding cars to get to your local gas station with the demo of Walking Simulator.</h4>
+</div>
+<br></br>
+<div class="container">
+<div class="glass">
+      <canvas id="unity-canvas" width=960 height=540 tabindex="-1"></canvas>
       <div id="unity-loading-bar">
         <div id="unity-logo"></div>
         <div id="unity-progress-bar-empty">
