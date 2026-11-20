@@ -77,6 +77,10 @@ html {
         background-size: cover;
         background-position: center;
     }
+
+    .body::before {
+        position: fixed;
+    }
 @media (prefers-color-scheme: dark) {
   Body {
     background-image: url('/assets/png/WallpaperMain-Dark.png');
@@ -103,6 +107,12 @@ html {
   box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), 
   inset 0 4px 20px rgba(255, 255, 255, 0.3);
 }
+  .glass-inner {
+  background: rgba(10, 10, 10, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.8);
+  border-radius: 2rem;
+  padding: 30px;
+}
 .glass::after {
   content: '';
   position: absolute;
@@ -112,12 +122,11 @@ html {
   height: 100%;
   background: rgba(255, 255, 255, 0.1);
   border-radius: 2rem;
-  backdrop-filter: blur(1px);
+  
   box-shadow: inset -10px -8px 0px -11px rgba(255, 255, 255, 1),
               inset 0px -9px 0px -8px rgba(255, 255, 255, 1);
   opacity: 1;
   z-index: -1;
-  filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
 }
 
 @media (prefers-color-scheme: dark)
@@ -132,6 +141,12 @@ html {
   box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), 
               inset 0 4px 20px rgba(255, 255, 255, 0.3);
 }
+  .glass-inner {
+  background: rgba(10, 10, 10, 0.15);
+  border: 1px solid rgba(0, 0, 0, 0.8);
+  border-radius: 2rem;
+  padding: 30px;
+}
 .glass::after {
   content: '';
   position: absolute;
@@ -141,12 +156,10 @@ html {
   height: 100%;
   background: rgba(255, 255, 255, 0.1);
   border-radius: 2rem;
-  backdrop-filter: blur(1px);
   box-shadow: inset -10px -8px 0px -11px rgb(44, 44, 44),
               inset 0px -9px 0px -8px rgb(36, 36, 36);
   opacity: 0.6;
   z-index: -1;
-  filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
 }
 }
 @media (prefers-color-scheme: light) {
@@ -160,6 +173,12 @@ html {
   box-shadow: 0 8px 32px rgba(31, 38, 135, 0.2), 
               inset 0 4px 20px rgba(255, 255, 255, 0.3);
 }
+.glass-inner {
+  background: rgba(255, 255, 255, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  border-radius: 2rem;
+  padding: 30px;
+}
 .glass::after {
   content: '';
   position: absolute;
@@ -169,12 +188,10 @@ html {
   height: 100%;
   background: rgba(255, 255, 255, 0.1);
   border-radius: 2rem;
-  backdrop-filter: blur(1px);
   box-shadow: inset -10px -8px 0px -11px rgba(255, 255, 255, 1),
               inset 0px -9px 0px -8px rgba(255, 255, 255, 1);
   opacity: 0.6;
   z-index: -1;
-  filter: blur(1px) drop-shadow(10px 4px 6px black) brightness(115%);
 }
 }
 .webicon {
@@ -261,8 +278,8 @@ a {
   <img src="/assets/png/newsdark.png" alt="News Logo" width="120" height="120" class="webicon"/>
 </picture>
 <h2>News</h2>
-<h3>Your center for updates on the website.</h3>
-<h3>Working on more updates and downloads</h3>
+<h3>Your center for updates on the website. (I'm gonna forget to update this beacause I'm lazy btw...)</h3>
+<h4>11/26/26: WOOWOWOWOWOWOW!!11!! ! ! The website just came out?? WOW!!!</h4>
   </div>
 <br></br>
 <br></br>
@@ -277,9 +294,9 @@ a {
   <img src="assets/png/infodark.png" alt="Info Logo" width="120" height="120" class="webicon"/>
 </picture>
 <h2>About Me</h2>
-<h3>Man, I'm surprised you didn't just scroll down to the games. Anyway, around these parts I go by the name Computer Guy. One of my favorite hobbies is messing with these funny little boxes called computers. (I know, who could've guessed.) Christ has truly given me a gift to be able to do this neat stuff, and I hope that you will come to know him as well.</h3>
-<h3>I make games, programs, and do just other dumb things with computers.</h3>
-<h4>And I use Linux. I know you want to switch. The bird is calling your name.....</h4>
+<h3>Man, I'm surprised you didn't just scroll down to the games. Sup. I'm Colt Parsons, and one of my favorite hobbies is messing with these funny little boxes called computers. (I know, who could've guessed.) Christ has truly given me a gift to be able to do this neat stuff, and I hope that you will come to know him as well.</h3>
+<h3>I make games, programs, and do just other dumb things with computers. One example was hacking my Nintendo Switch and adding Donald Trump to Smash Bros. That was fun.</h3>
+<h3>And I use Arch Btw. On my secondary laptop that I barely use. I know you want to switch. The bird is calling your name.....</h3>
   </div>
 <br></br>
 <br></br>
@@ -335,7 +352,7 @@ a {
 <h3>Well I'm going to assume your impaitent and just scrolled down to the games. If you did read the about me, then I give you full consent to find my address and deliver pizza or something to it. Go on. I'm waiting.</h3>
 <h3>Here, you'll find a collection of games made by yours truly, who is the best at programming ali-</h3>
 <br></br>
-<div class="glass">
+<div class="glass-inner">
 <picture>
 
   <source srcset="assets/png/wslight.png" media="(prefers-color-scheme: light)"/>
@@ -354,7 +371,7 @@ a {
 <h6>Itch.io Page</h6>
 </div>
 <br></br>
-<div class="glass">
+<div class="glass-inner">
 <picture>
 
   <source srcset="assets/png/complight.png" media="(prefers-color-scheme: light)"/>
@@ -364,16 +381,16 @@ a {
   <img src="assets/png/compdark.png" alt="ComputerGuy Logo" width="120" height="120" class="webicon"/>
 </picture>
 <h2>Computer Guy</h2>
-<h3>This game is my dream game; a work in progress. *Internal Screaming*</h3>
+<h3>This game was my dream game; a work in progress. *Internal Screaming*</h3>
 <h3>A 2D platformer about strategy, use your resources well to pass each level.</h3>
-<h3>This game is incredibly unfinished, and I may just redo this game from scratch entirely. Always have a small scope, kids.</h3>
+<h3>This game is incredibly unfinished, and I will probably never work on this again. You're welcome. Always have a small scope, kids.</h3>
 <br></br>
 <a target="_self" href="/games/compguy/index.html"><h6>Play Online</h6></a>
 <a target="_self" href="assets/downloads/compinstaller/Computer Guy Setup Wizard.msi"><h6>Download Installer</h6></a>
 <a target="_self" href="assets/downloads/complegacyinstaller/Computer Guy Legacy Package.msi"><h6>Download Legacy Installer</h6></a>
 </div>
 <br></br>
-<div class="glass">
+<div class="glass-inner">
 <picture>
 
   <source srcset="assets/png/guylight.png" media="(prefers-color-scheme: light)"/>
@@ -400,6 +417,7 @@ a {
 <h3>0/10: As soon as I typed in the URL for this website me and my computer were hospitialized. - Yaymers Notnexus</h3>
 <h3>3/10: Not gonna lie there should be more illegal stuff on here. - The Gigity Gamer</h3>
 <h3>1/10: Wasn't there supposed to be a games website here? - Litterally every middle schooler</h3>
+<h3>1.5/10: The guy forcing me to visit this website told me I would get a girlfriend and I haven't gotten one yet! - random man i found in five guys</h3>
 </div>
 <br></br>
 <br></br>
